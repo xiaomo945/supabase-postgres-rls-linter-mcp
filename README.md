@@ -1,5 +1,9 @@
 # Supabase & PostgreSQL RLS Security & Migration Linter (`flyinghippo/supabase-postgres-rls-linter-mcp`)
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/xiaomo945/supabase-postgres-rls-linter-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xiaomo945/supabase-postgres-rls-linter-mcp)
+
+> 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/supabase-postgres-rls-linter-mcp](https://glama.ai/mcp/servers/xiaomo945/supabase-postgres-rls-linter-mcp).
+
 Zero-Playwright **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) for Cursor, Claude Code, Lovable, and Bolt builders. Audits raw `.sql` migration text with **zero database connections or credentials required**.
 
 - **Free Browser Companion**: [VibeCheck RLS & CLAUDE.md Auditor](https://tryouraitools.com/tools/vibecheck-rls-claude-audit/) · [Compliance & Security Hub](https://tryouraitools.com/kit/)
