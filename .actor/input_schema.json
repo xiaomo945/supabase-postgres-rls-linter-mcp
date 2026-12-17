@@ -1,0 +1,37 @@
+{
+  "title": "Supabase & PostgreSQL RLS Linter Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Audit Mode",
+      "type": "string",
+      "editor": "select",
+      "description": "Select SQL audit scope or batch_all.",
+      "enum": ["rls-security-audit", "performance-index-audit", "ddl-risk-assessment", "batch_all"],
+      "default": "batch_all"
+    },
+    "sqlMigration": {
+      "title": "SQL Migration Text",
+      "type": "string",
+      "editor": "textarea",
+      "description": "Paste raw PostgreSQL / Supabase .sql migration statements (zero database connection or credentials uploaded).",
+      "prefill": "CREATE TABLE public.profiles (id uuid PRIMARY KEY, user_id uuid, email text);"
+    },
+    "ignoredPublicTables": {
+      "title": "Expected Public-Read Tables (Optional)",
+      "type": "array",
+      "editor": "json",
+      "description": "Optional list of intentionally public lookup tables excluded from missing-RLS blocking.",
+      "default": []
+    },
+    "includeLocalCliHint": {
+      "title": "Include Offline VibeShip Guard Link",
+      "type": "boolean",
+      "editor": "checkbox",
+      "description": "Include offline zero-upload audit companion link in output metadata.",
+      "default": true
+    }
+  },
+  "required": ["sqlMigration"]
+}

@@ -1,0 +1,30 @@
+{
+  "actorSpecification": 1,
+  "name": "supabase-postgres-rls-linter-mcp",
+  "title": "Supabase & PostgreSQL RLS Security & Migration Linter (MCP Server)",
+  "description": "Zero-Playwright Pay-Per-Event & MCP-ready B2B SQL migration auditor for Cursor, Claude Code, and Supabase workflows: detects missing ENABLE ROW LEVEL SECURITY, permissive USING (true) policies, unindexed auth.uid() bottlenecks, SECURITY DEFINER search_path gaps, and lock-heavy DDL.",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "payPerEvent": "./pay_per_event.json",
+  "mcpReady": true,
+  "defaultRunOptions": {
+    "memoryMbytes": 512,
+    "timeoutSecs": 180
+  },
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "Supabase RLS & Migration Audit Results",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": ["mode", "verdict", "tablesChecked", "rlsMissingCount", "permissivePolicyCount", "perfWarningsCount", "findings"]
+          }
+        }
+      }
+    }
+  }
+}

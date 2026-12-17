@@ -1,0 +1,26 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "currency": "USD",
+  "events": {
+    "actor-start": {
+      "eventTitle": "Actor run or MCP session startup",
+      "eventDescription": "Charged once per Actor execution or MCP server initialization.",
+      "eventPriceUsd": 0.0005
+    },
+    "rls-security-audit": {
+      "eventTitle": "RLS Coverage & Open-Policy Audit",
+      "eventDescription": "Verifies every CREATE TABLE enables ROW LEVEL SECURITY and flags dangerous USING (true) / WITH CHECK (true) policies.",
+      "eventPriceUsd": 0.006
+    },
+    "performance-index-audit": {
+      "eventTitle": "RLS auth.uid() Index & Query Bottleneck Lint",
+      "eventDescription": "Flags auth.uid() / auth.jwt() predicates missing wrapping (SELECT auth.uid()) initPlan or B-tree indexes.",
+      "eventPriceUsd": 0.004
+    },
+    "ddl-risk-assessment": {
+      "eventTitle": "Destructive DDL & Lock-Safety Check",
+      "eventDescription": "Catches SECURITY DEFINER functions missing SET search_path, DROP TABLE/COLUMN, and unguarded NOT NULL table rewrites.",
+      "eventPriceUsd": 0.003
+    }
+  }
+}

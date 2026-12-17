@@ -1,0 +1,31 @@
+{
+  "name": "supabase-postgres-rls-linter-mcp",
+  "version": "1.0.0",
+  "description": "Zero-Playwright Apify Pay-Per-Event & MCP Server linting PostgreSQL & Supabase .sql migrations for missing RLS, USING (true) leaks, unindexed auth.uid() initPlan bottlenecks, and SECURITY DEFINER or lock-heavy DDL.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://tryouraitools.com/tools/vibecheck-rls-claude-audit/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/supabase-postgres-rls-linter-mcp.git"
+  },
+  "scripts": {
+    "test": "node --test tests/test_actor.mjs",
+    "start": "node src/main.mjs",
+    "start:mcp-stdio": "node src/main.mjs --mcp-stdio"
+  },
+  "optionalDependencies": {
+    "apify": "^3.2.6"
+  },
+  "keywords": [
+    "supabase rls linter",
+    "postgres security audit",
+    "sql migration safety",
+    "row level security mcp",
+    "vibecoding database audit",
+    "supabase policy checker"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
