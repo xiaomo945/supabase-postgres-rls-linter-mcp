@@ -1,5 +1,7 @@
 # Supabase & PostgreSQL RLS Security & Migration Linter (`flyinghippo/supabase-postgres-rls-linter-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xiaomo945-supabase-postgres-rls-linter-mcp-293f6e08/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xiaomo945-supabase-postgres-rls-linter-mcp-293f6e08)
+
 [![Glama MCP Server](https://glama.ai/mcp/servers/xiaomo945/supabase-postgres-rls-linter-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xiaomo945/supabase-postgres-rls-linter-mcp)
 
 > 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/supabase-postgres-rls-linter-mcp](https://glama.ai/mcp/servers/xiaomo945/supabase-postgres-rls-linter-mcp).
